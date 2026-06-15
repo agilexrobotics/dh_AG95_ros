@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="namespace" default="dh_right" />
+
+  <arg name="GripperID" default="1" />
+  <arg name="GripperModel" default="AG95_MB" />
+  <arg name="Connectport" default="/dev/DH_hand_right" />
+  <arg name="Baudrate" default="115200" />
+  <!-- <arg name="Serial_data_timout" default="0.02" /> -->
+
+  <arg name="output" default="screen" />
+  <arg name="respawn" default="true" />
+  <arg name="required" default="false" />
+
+  <include file="$(find dh_gripper_driver)/launch/dh_gripper.launch">
+    <arg name="namespace" value="$(arg namespace)" />
+    <arg name="GripperID" value="$(arg GripperID)" />
+    <arg name="GripperModel" value="$(arg GripperModel)" />
+    <arg name="Connectport" value="$(arg Connectport)" />
+    <arg name="Baudrate" value="$(arg Baudrate)" />
+    <!-- <arg name="Serial_data_timout" value="$(arg Serial_data_timout)" /> -->
+
+    <arg name="output" value="$(arg output)" />
+    <arg name="respawn" value="$(arg respawn)" />
+    <arg name="required" value="$(arg required)" />
+  </include>
+</launch>

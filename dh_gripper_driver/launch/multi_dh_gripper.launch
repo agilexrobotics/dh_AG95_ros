@@ -1,0 +1,4 @@
+<launch>
+    <include file="$(find dh_gripper_driver)/launch/dh_gripper_left.launch"/>
+    <include file="$(find dh_gripper_driver)/launch/dh_gripper_right.launch"/>
+</launch>

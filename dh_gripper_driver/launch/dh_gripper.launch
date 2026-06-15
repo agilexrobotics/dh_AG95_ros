@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="namespace" default="/" />
+
+  <arg name="GripperID" default="1" />
+  <arg name="GripperModel" default="AG95_MB" />
+  <arg name="Connectport" default="/dev/dh_ag95_gripper_right" />
+  <arg name="Baudrate" default="115200" />
+  <arg name="Serial_data_timout" default="0.05" />
+  <arg name="topicHz" default="50" />
+  <arg name="StateReadHz" default="20" />
+  <arg name="ReadPauseAfterCommand" default="0.05" />
+
+  <arg name="output" default="screen" />
+  <arg name="respawn" default="false" />
+  <arg name="required" default="true" />
+
+  <node pkg="dh_gripper_driver"
+        type="dh_gripper_driver_node.py"
+        name="dh_gripper_driver"
+        ns="$(arg namespace)"
+        output="$(arg output)"
+        respawn="$(arg respawn)"
+        required="$(arg required)">
+    <param name="Gripper_ID" value="$(arg GripperID)" />
+    <param name="Gripper_Model" value="$(arg GripperModel)" />
+    <param name="Connect_port" value="$(arg Connectport)" />
+    <param name="BaudRate" value="$(arg Baudrate)" />
+    <param name="Serial_data_timout" value="$(arg Serial_data_timout)" />
+    <param name="topicHz" value="$(arg topicHz)" />
+    <param name="StateReadHz" value="$(arg StateReadHz)" />
+    <param name="ReadPauseAfterCommand" value="$(arg ReadPauseAfterCommand)" />
+  </node>
+</launch>

@@ -1,0 +1,2 @@
+KERNEL=="ttyUSB*",ATTRS{idVendor}=="0403",ATTRS{idProduct}=="6001",ATTRS{serial}=="BG00V2MT",MODE:="0666",SYMLINK+="DH_hand_right"
+KERNEL=="ttyUSB*",ATTRS{idVendor}=="0403",ATTRS{idProduct}=="6001",ATTRS{serial}=="BG00WMCE",MODE:="0666",SYMLINK+="DH_hand_left"

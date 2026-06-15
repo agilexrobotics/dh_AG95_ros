@@ -1,0 +1,7 @@
+{
+    "portName": "/dev/dh_ag95_gripper_right",
+    "baudRate": 115200 ,
+    "timeout":0.02,
+    "dataFormat":"hex",
+    "topicHz":50
+}
